@@ -1,0 +1,389 @@
+2025-08-09 16:25:13,516 [INFO] Received request to upload 2 files.
+2025-08-09 16:25:13,517 [INFO] Processing file: ResumeShiwaliBharati.pdf with content type application/pdf
+2025-08-09 16:25:13,631 [INFO] CV parsing workflow started for file: ResumeShiwaliBharati.pdf
+2025-08-09 16:25:16,647 [INFO] CV parsing workflow ended for file: ResumeShiwaliBharati.pdf
+2025-08-09 16:25:16,648 [INFO] Processing file: mohsinCV.pdf with content type application/pdf
+2025-08-09 16:25:16,864 [INFO] CV parsing workflow started for file: mohsinCV.pdf
+2025-08-09 16:25:36,585 [INFO] CV parsing workflow ended for file: mohsinCV.pdf
+2025-08-09 16:25:36,585 [INFO] Finished processing all files.
+2025-08-09 16:26:20,360 [INFO] Received request to upload 2 files.
+2025-08-09 16:26:20,361 [INFO] Processing file: ResumeShiwaliBharati.pdf with content type application/pdf
+2025-08-09 16:26:20,376 [INFO] CV parsing workflow started for file: ResumeShiwaliBharati.pdf
+2025-08-09 16:26:23,233 [INFO] CV parsing workflow ended for file: ResumeShiwaliBharati.pdf
+2025-08-09 16:26:23,233 [INFO] Processing file: mohsinCV.pdf with content type application/pdf
+2025-08-09 16:26:23,490 [INFO] CV parsing workflow started for file: mohsinCV.pdf
+2025-08-09 16:26:33,367 [INFO] CV parsing workflow ended for file: mohsinCV.pdf
+2025-08-09 16:26:33,368 [INFO] Finished processing all files.
+2025-08-09 16:28:24,803 [INFO] Received request to upload 2 files.
+2025-08-09 16:28:24,804 [INFO] receved files: 2 
+2025-08-09 16:28:24,805 [INFO] Processing file: ResumeShiwaliBharati.pdf with content type application/pdf
+2025-08-09 16:28:24,899 [INFO] CV parsing workflow started for file: ResumeShiwaliBharati.pdf
+2025-08-09 16:28:27,127 [INFO] CV parsing workflow ended for file: ResumeShiwaliBharati.pdf
+2025-08-09 16:28:27,128 [INFO] receved files: 2 
+2025-08-09 16:28:27,128 [INFO] Processing file: mohsinCV.pdf with content type application/pdf
+2025-08-09 16:28:27,426 [INFO] CV parsing workflow started for file: mohsinCV.pdf
+2025-08-09 16:28:51,202 [INFO] CV parsing workflow ended for file: mohsinCV.pdf
+2025-08-09 16:28:51,203 [INFO] Finished processing all files.
+2025-08-09 16:31:37,638 [INFO] Received request to upload 2 files.
+2025-08-09 16:31:37,638 [INFO] Processing file: ResumeShiwaliBharati.pdf with content type application/pdf
+2025-08-09 16:31:37,747 [INFO] CV parsing workflow started for file: ResumeShiwaliBharati.pdf
+2025-08-09 16:31:40,481 [INFO] CV parsing workflow ended for file: ResumeShiwaliBharati.pdf
+2025-08-09 16:31:40,482 [INFO] Processing file: mohsinCV.pdf with content type application/pdf
+2025-08-09 16:31:40,710 [INFO] CV parsing workflow started for file: mohsinCV.pdf
+2025-08-09 16:31:51,775 [INFO] CV parsing workflow ended for file: mohsinCV.pdf
+2025-08-09 16:31:51,775 [INFO]  **************    Finished processing all files. **************************
+2025-08-09 16:32:02,167 [INFO] Received request to upload 1 files.
+2025-08-09 16:32:02,167 [INFO] Processing file: mohsinCV.pdf with content type application/pdf
+2025-08-09 16:32:02,427 [INFO] CV parsing workflow started for file: mohsinCV.pdf
+2025-08-09 16:32:54,813 [INFO] CV parsing workflow ended for file: mohsinCV.pdf
+2025-08-09 16:32:54,814 [INFO]  **************    Finished processing all files. **************************
+2025-08-09 16:33:33,021 [INFO] Received request to upload 1 files.
+2025-08-09 16:33:33,022 [INFO] Processing file: mohsinCV.pdf with content type application/pdf
+2025-08-09 16:33:33,324 [INFO] CV parsing workflow started for file: mohsinCV.pdf
+2025-08-09 16:34:28,336 [INFO] CV parsing workflow ended for file: mohsinCV.pdf
+2025-08-09 16:34:28,336 [INFO]  ********************   Finished processing all files. ********************  
+2025-08-09 16:42:11,738 [INFO] Received request to upload 1 files.
+2025-08-09 16:42:11,899 [INFO] Processing file: mohsinCV.pdf with content type application/pdf
+2025-08-09 16:42:12,148 [INFO] CV parsing workflow started for file: mohsinCV.pdf
+2025-08-09 16:42:16,819 [INFO] CV parsing workflow ended for file: mohsinCV.pdf
+2025-08-09 16:42:16,820 [INFO]  ********************   Finished processing all files. ********************  
+2025-08-09 16:45:41,560 [INFO] Received request to upload 1 files.
+2025-08-09 16:45:41,561 [INFO] Processing file: mohsinCV.pdf with content type application/pdf
+2025-08-09 16:45:41,838 [INFO] CV parsing workflow started for file: mohsinCV.pdf
+2025-08-09 16:45:44,900 [INFO] CV parsing workflow ended for file: mohsinCV.pdf
+2025-08-09 16:45:44,901 [INFO]  ********************   Finished processing all files. ********************  
+2025-08-09 16:47:36,231 [INFO] Received request to upload 1 files.
+2025-08-09 16:47:36,232 [INFO] Processing file: mohsinCV.pdf with content type application/pdf
+2025-08-09 16:47:36,515 [INFO] CV parsing workflow started for file: mohsinCV.pdf
+2025-08-09 16:47:39,769 [INFO] CV parsing workflow ended for file: mohsinCV.pdf
+2025-08-09 16:47:39,770 [INFO]  ********************   Finished processing all files. ********************  
+2025-08-13 22:39:06,266 [INFO] Received request to upload 1 files.
+2025-08-13 22:39:06,267 [INFO] Processing file: Praveen’s resume.pdf with content type application/pdf
+2025-08-13 22:39:06,490 [INFO] CV parsing workflow started for file: Praveen’s resume.pdf
+2025-08-13 22:39:14,112 [INFO] CV parsing workflow ended for file: Praveen’s resume.pdf
+2025-08-13 22:39:14,113 [INFO]  ********************   Finished processing all files. ********************  
+2025-08-13 22:49:50,347 [INFO] Received request to upload 1 files.
+2025-08-13 22:49:50,348 [INFO] Processing file: Praveen’s resume.pdf with content type application/pdf
+2025-08-13 22:49:50,424 [INFO] CV parsing workflow started for file: Praveen’s resume.pdf
+2025-08-13 22:49:53,456 [INFO] CV parsing workflow ended for file: Praveen’s resume.pdf
+2025-08-13 22:49:53,457 [INFO]  ********************   Finished processing all files. ********************  
+2025-08-13 22:54:40,008 [INFO] Received request to parse job description.
+2025-08-13 22:54:40,009 [INFO] Processing raw JD text input.
+2025-08-13 22:54:40,009 [INFO] Starting JD parsing workflow.
+2025-08-13 22:54:40,014 [ERROR] Error parsing job description: 'Prompt'
+2025-08-13 22:56:52,941 [INFO] Received request to parse job description.
+2025-08-13 22:56:52,942 [INFO] Processing raw JD text input.
+2025-08-13 22:56:52,943 [INFO] Starting JD parsing workflow.
+2025-08-13 22:56:52,946 [ERROR] Error parsing job description: 'Prompt'
+2025-08-13 22:57:03,993 [INFO] Received request to parse job description.
+2025-08-13 22:57:03,994 [INFO] Processing raw JD text input.
+2025-08-13 22:57:03,995 [INFO] Starting JD parsing workflow.
+2025-08-13 22:57:03,998 [ERROR] Error parsing job description: 'Prompt'
+2025-08-13 22:58:52,581 [INFO] Received request to parse job description.
+2025-08-13 22:58:52,586 [INFO] Processing raw JD text input.
+2025-08-13 22:58:52,587 [INFO] Starting JD parsing workflow.
+2025-08-13 22:59:04,300 [ERROR] Error parsing job description: Failed to parse JD_Parsed from completion {"Job Title": "Full Stack Data Scientist", "Company Name": null, "Job ID": null, "Department": "Data Science & Analytics", "Core Responsibilities / Day-to-Day Duties": ["Develop new Algorithms that involve descriptive, prescriptive, predictive analytics, advanced statistics, and big Data.", "Create data visualization to provide analytical insights.", "Collaborate with several subject matter experts in the organization for deployment and validation of algorithms on existing products.", "Work with software engineering best practices such as version control, continuous integration, test driven development.", "Lead and provide technical guidance to a team of data analysts and programmers to derive actionable insights from structured / unstructured data.", "Create high quality documentation of developed solutions.", "Define work packages for external partners for analytics task and steer the development by meeting quality requirements along with timeline."], "Experience Required/": {"minimum": 6, "maximum": 10}, "Salary Range (INR)": null, "technical Skills": ["Matlab", "Python", "Machine Learning", "k-Nearest Neighbors", "Naive Bayes", "SVM", "Decision Forests", "matplotlib", "ggplot", "d3.js.", "Tableau", "Version control", "Agile", "Scrum", "test driven development", "data visualization", "Stakeholder management", "Analytics"], "Soft Skills Required": ["Excellent Communication Skills", "Stakeholder management", "Business acumen and strategic inclination to help leadership take data driven decisions.", "Ability to create business proposals.", "Attention to detail and strong data orientation.", "Ability to work in global cross functional teams."], "Tools, Tech Stack & Platforms": ["Matlab", "Python", "Matplotlib", "Ggplot", "D3.js.", "Tableau"], "Required Qualifications": ["Minimum Bachelors / Masters in Engineering"], "Required Certifications": [], "Work Mode": "Full Time, Permanent", "Location": null, "Job Level": null, "Notice Period Required": null, "Job Keywords": ["Internal combustion engine", "associated subsystems", "Scrum methodology", "Agile framework", "German language"]}. Got: 1 validation error for JD_Parsed
+output
+  Field required [type=missing, input_value={'Job Title': 'Full Stack...rk', 'German language']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-08-13 23:00:03,938 [INFO] Received request to parse job description.
+2025-08-13 23:00:03,942 [INFO] Processing raw JD text input.
+2025-08-13 23:00:03,944 [INFO] Starting JD parsing workflow.
+2025-08-13 23:00:07,200 [INFO] JD parsing completed.
+2025-08-13 23:05:50,092 [INFO] Received request to parse job description.
+2025-08-13 23:05:50,093 [INFO] Processing raw JD text input.
+2025-08-13 23:05:50,094 [INFO] Starting JD parsing workflow.
+2025-08-13 23:05:52,800 [INFO] JD parsing completed.
+2025-08-13 23:06:26,886 [INFO] Received request to parse job description.
+2025-08-13 23:06:26,886 [INFO] Processing raw JD text input.
+2025-08-13 23:06:26,887 [INFO] Starting JD parsing workflow.
+2025-08-13 23:06:30,064 [INFO] JD parsing completed.
+2025-08-13 23:07:31,433 [INFO] Received request to parse job description.
+2025-08-13 23:07:31,434 [INFO] Processing raw JD text input.
+2025-08-13 23:07:31,434 [INFO] Starting JD parsing workflow.
+2025-08-13 23:07:34,347 [INFO] JD parsing completed.
+2025-08-13 23:08:17,763 [INFO] Received request to parse job description.
+2025-08-13 23:08:17,763 [INFO] Processing raw JD text input.
+2025-08-13 23:08:17,764 [INFO] Starting JD parsing workflow.
+2025-08-13 23:08:20,489 [INFO] JD parsing completed.
+2025-08-13 23:09:16,482 [INFO] Received request to parse job description.
+2025-08-13 23:09:16,483 [INFO] Processing raw JD text input.
+2025-08-13 23:09:16,484 [INFO] Starting JD parsing workflow.
+2025-08-13 23:09:20,024 [INFO] JD parsing completed.
+2025-08-13 23:11:34,259 [INFO] Received request to parse job description.
+2025-08-13 23:11:34,260 [INFO] Processing raw JD text input.
+2025-08-13 23:11:34,260 [INFO] Starting JD parsing workflow.
+2025-08-13 23:11:38,396 [INFO] JD parsing completed.
+2025-08-13 23:15:44,284 [INFO] Received request to parse job description.
+2025-08-13 23:15:44,285 [INFO] Processing raw JD text input.
+2025-08-13 23:15:44,286 [INFO] Starting JD parsing workflow.
+2025-08-13 23:15:49,122 [ERROR] Error parsing job description: Failed to parse JD_Parsed from completion {"Job Title": "Full Stack Data Scientist", "Company Name": null, "Job ID": null, "Department": "Data Science & Analytics", "Core Responsibilities / Day-to-Day Duties": ["Develop new algorithms involving descriptive, prescriptive, predictive analytics, advanced statistics, and big data", "Continuously apply latest techniques and methodologies in data analytics, machine learning, and statistics", "Understand complex problem statements and break them down into manageable tasks or work-packages", "Maintain familiarity with Agile frameworks", "Create data visualizations to provide analytical insights", "Collaborate with subject matter experts for deployment and validation of algorithms on existing products", "Apply software engineering best practices such as version control, continuous integration, and test\u2011driven development", "Automate repetitive tasks", "Define work packages for external partners and steer development to meet quality and timeline requirements", "Lead and provide technical guidance to a team of data analysts and programmers", "Ensure quality of data and solutions", "Create high\u2011quality documentation of developed solutions"], "Experience Required/": {"minimum": 6, "maximum": 10}, "Salary Range (INR)": null, "technical Skills": ["Machine Learning", "Matlab", "Python", "Data Visualization", "Version Control", "Continuous Integration", "Test Driven Development", "Agile", "Scrum", "Data Analytics", "Statistical Analysis", "Regression Analysis", "Time Series Analysis", "Big Data"], "Soft Skills Required": ["Excellent Communication Skills", "Stakeholder Management", "Business Acumen", "Strategic Thinking", "Attention to Detail", "Data Orientation", "Team Collaboration", "German Language"], "Tools, Tech Stack & Platforms": ["Version Control", "Continuous Integration", "Test Driven Development", "Matlab", "Python", "matplotlib", "ggplot", "d3.js", "Tableau"], "Required Qualifications": ["Bachelor's degree in Engineering", "Master's degree in Engineering"], "Required Certifications": [], "Work Mode": null, "Location": null, "Job Level": null, "Notice Period Required": null, "Job Keywords": ["Full Stack Data Scientist", "Aviation", "Data Science", "Machine Learning", "Analytics", "Agile", "Scrum", "Internal Combustion Engine"]}. Got: 1 validation error for JD_Parsed
+output
+  Field required [type=missing, input_value={'Job Title': 'Full Stack...nal Combustion Engine']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-08-13 23:15:54,724 [INFO] Received request to parse job description.
+2025-08-13 23:15:54,725 [INFO] Processing raw JD text input.
+2025-08-13 23:15:54,726 [INFO] Starting JD parsing workflow.
+2025-08-13 23:15:57,840 [INFO] JD parsing completed.
+2025-08-13 23:17:28,889 [INFO] Received request to parse job description.
+2025-08-13 23:17:28,890 [INFO] Processing raw JD text input.
+2025-08-13 23:17:28,891 [INFO] Starting JD parsing workflow.
+2025-08-13 23:17:31,976 [INFO] JD parsing completed.
+2025-08-13 23:17:58,390 [INFO] Received request to parse job description.
+2025-08-13 23:17:58,390 [INFO] Processing raw JD text input.
+2025-08-13 23:17:58,391 [INFO] Starting JD parsing workflow.
+2025-08-13 23:18:02,047 [INFO] JD parsing completed.
+2025-08-13 23:18:05,203 [INFO] Received request to parse job description.
+2025-08-13 23:18:05,204 [INFO] Processing raw JD text input.
+2025-08-13 23:18:05,205 [INFO] Starting JD parsing workflow.
+2025-08-13 23:18:07,967 [INFO] JD parsing completed.
+2025-08-15 15:01:19,182 [INFO] Received request to upload 1 files.
+2025-08-15 15:01:19,183 [INFO] Processing file: Praveen’s resume.pdf with content type application/pdf
+2025-08-15 15:01:19,405 [INFO] CV parsing workflow started for file: Praveen’s resume.pdf
+2025-08-15 15:01:31,344 [INFO] CV parsing workflow ended for file: Praveen’s resume.pdf
+2025-08-15 15:01:31,345 [INFO]  ********************   Finished processing all files. ********************  
+2025-08-15 15:03:25,586 [INFO] Received request to parse job description.
+2025-08-15 15:03:25,586 [INFO] Processing raw JD text input.
+2025-08-15 15:03:25,588 [INFO] Starting JD parsing workflow.
+2025-08-15 15:03:29,971 [INFO] JD parsing completed.
+2025-08-15 15:03:47,568 [INFO] Received request to parse job description.
+2025-08-15 15:03:47,568 [INFO] Processing raw JD text input.
+2025-08-15 15:03:47,580 [INFO] Starting JD parsing workflow.
+2025-08-15 15:03:51,397 [INFO] JD parsing completed.
+2025-08-15 15:03:54,315 [INFO] Received request to parse job description.
+2025-08-15 15:03:54,322 [INFO] Processing raw JD text input.
+2025-08-15 15:03:54,354 [INFO] Starting JD parsing workflow.
+2025-08-15 15:03:58,405 [INFO] JD parsing completed.
+2025-08-15 15:07:03,002 [INFO] Received request to upload 1 files.
+2025-08-15 15:07:03,005 [INFO] Processing file: Praveen’s resume.pdf with content type application/pdf
+2025-08-15 15:07:03,086 [INFO] CV parsing workflow started for file: Praveen’s resume.pdf
+2025-08-15 15:07:12,309 [INFO] CV parsing workflow ended for file: Praveen’s resume.pdf
+2025-08-15 15:07:12,311 [INFO]  ********************   Finished processing all files. ********************  
+2025-08-15 15:07:36,655 [INFO] Received request to parse job description.
+2025-08-15 15:07:36,655 [INFO] Processing raw JD text input.
+2025-08-15 15:07:36,656 [INFO] Starting JD parsing workflow.
+2025-08-15 15:07:41,206 [INFO] JD parsing completed.
+2025-08-21 11:07:56,788 [INFO] Received request to upload 2 files.
+2025-08-21 11:07:56,789 [INFO] Processing file: Praveen’s resume.pdf with content type application/pdf
+2025-08-21 11:07:57,103 [INFO] CV parsing workflow started for file: Praveen’s resume.pdf
+2025-08-21 11:08:13,050 [INFO] CV parsing workflow ended for file: Praveen’s resume.pdf
+2025-08-21 11:08:13,050 [INFO] Processing file: Deependra Manav.pdf with content type application/pdf
+2025-08-21 11:08:13,080 [INFO] CV parsing workflow started for file: Deependra Manav.pdf
+2025-08-21 11:08:24,430 [INFO] CV parsing workflow ended for file: Deependra Manav.pdf
+2025-08-21 11:08:24,430 [INFO]  ********************   Finished processing all files. ********************  
+2025-08-21 11:09:55,491 [INFO] Received request to parse job description.
+2025-08-21 11:09:55,492 [INFO] Processing raw JD text input.
+2025-08-21 11:09:55,493 [INFO] Starting JD parsing workflow.
+2025-08-21 11:10:00,063 [ERROR] Error parsing job description: Failed to parse JD_Parsed from completion {"Job Title": ["Associate Data Scientist", "Data Scientist \u2013 Artificial Intelligence"], "Job ID": null, "Notice Period Required": null, "Work Mode": null, "Links": null, "profile": "As an Associate Data Scientist at IBM, you will work to solve business problems using leading edge and open-source tools such as Python, R, and TensorFlow, combined with IBM tools and our AI application suites.", "Location": "Pune", "Job Level": "Associate", "Company Name": "IBM", "Experience Required/": {"minimum": 3, "maximum": 7}, "Key Responsibilities": ["Implementing and validating predictive and prescriptive models and creating and maintaining statistical models with a focus on big data & incorporating machine learning techniques in your projects", "Writing programs to cleanse and integrate data in an efficient and reusable manner", "Working in an Agile, collaborative environment, partnering with other scientists, engineers, consultants and database administrators of all backgrounds and disciplines to bring analytical rigor and statistical methods to the challenges of predicting behaviors", "Communicating with internal and external clients to understand and define business needs and appropriate modelling techniques to provide analytical solutions", "Evaluating modelling results and communicating the results to technical and non-technical audiences", "Develop POCs to validate and showcase the feasibility and effectiveness of the proposed AI solutions", "Collaborate with development teams to implement and iterate on POCs, ensuring alignment with customer requirements and expectations", "Help in showcasing the ability of Gen AI code assistant to refactor/rewrite and document code from one language to another, particularly COBOL to JAVA through rapid prototypes/POC", "Document solution architectures, design decisions, implementation details, and lessons learned", "Create technical documentation, white papers, and best practice guides"], "Required Education": ["Bachelor's Degree", "Master's Degree"], "Required Certifications": [], "Required Core Skills": ["Python", "scikit-learn", "TensorFlow", "PyTorch", "Keras", "natural language processing", "predictive", "PySpark", "Hugging Face", "machine learning", "prototype", "artificial intelligence", "SQL", "pandas", "deep learning", "R", "Java", "COBOL", "data science", "matplotlib", "big data", "statistics"], "Required Soft Skills": null, "Required Technical Skills": ["Python", "R", "TensorFlow", "PyTorch", "Keras", "Hugging Face", "SciKit Learn", "Pandas", "Matplotlib", "SQL", "PySpark", "COBOL", "Java"], "Required Frameworks, Libraries and Softwear": ["TensorFlow", "PyTorch", "Keras", "Hugging Face", "SciKit Learn", "Pandas", "Matplotlib", "PySpark", "COBOL", "Java", "R", "SQL"], "Required Languages": ["Python", "R", "SQL", "Java", "COBOL", "PySpark"], "Department": "Data Science & Analytics", "Job Keywords": ["AI application suites", "big data", "machine learning", "predictive models", "prescriptive models", "Agile", "POC", "Gen AI code assistant", "deep learning", "natural language processing", "data cleansing", "data integration", "statistical models", "cloud platforms"]}. Got: 1 validation error for JD_Parsed
+JD
+  Field required [type=missing, input_value={'Job Title': ['Associate...ls', 'cloud platforms']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-08-21 11:11:16,607 [INFO] Received request to parse job description.
+2025-08-21 11:11:16,608 [INFO] Processing raw JD text input.
+2025-08-21 11:11:16,609 [INFO] Starting JD parsing workflow.
+2025-08-21 11:11:20,674 [ERROR] Error parsing job description: 'JD_Parsed' object has no attribute 'output'
+2025-08-21 11:12:44,853 [INFO] Received request to parse job description.
+2025-08-21 11:12:44,854 [INFO] Processing raw JD text input.
+2025-08-21 11:12:44,854 [INFO] Starting JD parsing workflow.
+2025-08-21 11:12:48,833 [ERROR] Error parsing job description: 'JD_Parsed' object has no attribute 'output'
+2025-08-21 11:14:08,317 [INFO] Received request to parse job description.
+2025-08-21 11:14:08,318 [INFO] Processing raw JD text input.
+2025-08-21 11:14:08,320 [INFO] Starting JD parsing workflow.
+2025-08-21 11:14:12,413 [ERROR] Error parsing job description: Failed to parse JD_Parsed from completion {"Job Title": ["Associate Data Scientist", "Data Scientist-Artificial Intelligence"], "Job ID": null, "Notice Period Required": null, "Work Mode": null, "Links": null, "profile": "As an Associate Data Scientist at IBM, you will work to solve business problems using leading edge and open-source tools such as Python, R, and TensorFlow, combined with IBM tools and our AI application suites.", "Location": "Pune", "Job Level": "Associate", "Company Name": "IBM", "Experience Required/": {"minimum": 3, "maximum": 7}, "Key Responsibilities": ["Implementing and validating predictive and prescriptive models and creating and maintaining statistical models with a focus on big data & incorporating machine learning techniques in projects", "Writing programs to cleanse and integrate data in an efficient and reusable manner", "Working in an Agile, collaborative environment, partnering with other scientists, engineers, consultants and database administrators to bring analytical rigor and statistical methods to predicting behaviors", "Communicating with internal and external clients to understand and define business needs and appropriate modelling techniques to provide analytical solutions", "Evaluating modelling results and communicating the results to technical and non-technical audiences", "Developing Proof of Concept (POC) solutions to validate and showcase AI feasibility and effectiveness", "Documenting solution architectures, design decisions, implementation details, and lessons learned", "Refactoring/rewriting and documenting code from one language to another, particularly COBOL to JAVA through rapid prototypes/POC"], "Required Education": ["Bachelor's Degree", "Master's Degree"], "Required Certifications": [], "Required Core Skills": ["Python", "AI frameworks", "SciKit Learn", "Pandas", "Matplotlib", "Cloud platforms", "COBOL", "JAVA", "pyspark", "R"], "Required Soft Skills": ["Communication", "Agile Collaboration"], "Required Technical Skills": ["Python", "R", "TensorFlow", "PyTorch", "Keras", "Hugging Face", "SciKit Learn", "Pandas", "Matplotlib", "PySpark", "COBOL", "JAVA"], "Required Frameworks, Libraries and Softwear": ["Python", "TensorFlow", "PyTorch", "Keras", "Hugging Face", "SciKit Learn", "Pandas", "Matplotlib", "PySpark", "R", "COBOL", "JAVA"], "Required Languages": ["Python", "R", "COBOL", "JAVA"], "Department": "Data Science & Analytics", "Job Keywords": ["Artificial Intelligence", "Machine Learning", "Data Science", "Predictive Modeling", "Statistical Models", "Big Data", "Agile", "Cloud Platforms", "TensorFlow", "PyTorch", "Keras", "Hugging Face", "SciKit Learn", "Pandas", "Matplotlib", "PySpark", "COBOL", "JAVA", "POC", "Deep Learning", "Natural Language Processing"]}. Got: 1 validation error for JD_Parsed
+JD
+  Field required [type=missing, input_value={'Job Title': ['Associate...l Language Processing']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-08-21 11:15:13,767 [INFO] Received request to parse job description.
+2025-08-21 11:15:13,770 [INFO] Processing raw JD text input.
+2025-08-21 11:15:13,771 [INFO] Starting JD parsing workflow.
+2025-08-21 11:15:16,984 [ERROR] Error parsing job description: 'JD_Parsed' object has no attribute 'output'
+2025-08-21 11:17:48,106 [INFO] Received request to parse job description.
+2025-08-21 11:17:48,107 [INFO] Processing raw JD text input.
+2025-08-21 11:17:48,108 [INFO] Starting JD parsing workflow.
+2025-08-21 11:17:51,955 [ERROR] Error parsing job description: 'JD_Parsed' object has no attribute 'output'
+2025-08-21 11:17:58,308 [INFO] Received request to parse job description.
+2025-08-21 11:17:58,309 [INFO] Processing raw JD text input.
+2025-08-21 11:17:58,310 [INFO] Starting JD parsing workflow.
+2025-08-21 11:18:01,354 [ERROR] Error parsing job description: 'JD_Parsed' object has no attribute 'output'
+2025-08-21 11:18:57,717 [INFO] Received request to parse job description.
+2025-08-21 11:18:57,718 [INFO] Processing raw JD text input.
+2025-08-21 11:18:57,718 [INFO] Starting JD parsing workflow.
+2025-08-21 11:19:02,348 [ERROR] Error parsing job description: 'JD_Parsed' object has no attribute 'output'
+2025-08-21 11:19:41,025 [INFO] Received request to parse job description.
+2025-08-21 11:19:41,026 [INFO] Processing raw JD text input.
+2025-08-21 11:19:41,026 [INFO] Starting JD parsing workflow.
+2025-08-21 11:19:44,852 [ERROR] Error __ parsing job description: 'JD_Parsed' object has no attribute 'output'
+2025-08-21 11:20:38,028 [INFO] Received request to parse job description.
+2025-08-21 11:20:38,029 [INFO] Processing raw JD text input.
+2025-08-21 11:20:38,030 [INFO] Starting JD parsing workflow.
+2025-08-21 11:20:42,405 [ERROR] Error __ parsing job description: Failed to parse JD_Parsed from completion {"Job Title": ["Associate Data Scientist"], "Job ID": null, "Notice Period Required": null, "Work Mode": null, "Links": null, "profile": "As an Associate Data Scientist at IBM, you will work to solve business problems using leading edge and open\u2011source tools such as Python, R, and TensorFlow, combined with IBM tools and our AI application suites.", "Location": "Pune", "Job Level": "Associate", "Company Name": "IBM", "Experience Required/": {"minimum": 3, "maximum": 7}, "Key Responsibilities": ["Implement and validate predictive and prescriptive models and create and maintain statistical models with a focus on big data and machine learning techniques.", "Write programs to cleanse and integrate data in an efficient and reusable manner.", "Work in an Agile, collaborative environment partnering with scientists, engineers, consultants and database administrators to bring analytical rigor and statistical methods to the challenges of predicting behaviors.", "Communicate with internal and external clients to understand and define business needs and appropriate modelling techniques to provide analytical solutions.", "Evaluate modelling results and communicate the results to technical and non\u2011technical audiences.", "Develop Proof of Concept (POC) solutions to validate and showcase the feasibility and effectiveness of proposed AI solutions.", "Assist in showcasing the Gen AI code assistant to refactor/rewrite and document code from COBOL to JAVA through rapid prototypes/POC.", "Document solution architectures, design decisions, implementation details, and lessons learned.", "Create technical documentation, white papers, and best practice guides."], "Required Education": ["Bachelor's Degree"], "Required Certifications": [], "Required Core Skills": ["Python", "AI Frameworks (TensorFlow, PyTorch, Keras, Hugging Face)", "SciKit Learn", "Pandas", "Matplotlib", "SQL", "R", "PySpark", "COBOL", "JAVA", "Cloud Platforms", "Machine Learning", "Deep Learning", "Natural Language Processing", "Big Data", "Statistics"], "Required Soft Skills": [], "Required Technical Skills": ["Python", "R", "TensorFlow", "PyTorch", "Keras", "Hugging Face", "SciKit Learn", "Pandas", "Matplotlib", "PySpark", "SQL", "COBOL", "JAVA", "Cloud Platforms"], "Required Frameworks, Libraries and Softwear": ["TensorFlow", "PyTorch", "Keras", "Hugging Face", "SciKit Learn", "Pandas", "Matplotlib", "PySpark", "SQL", "COBOL", "JAVA", "Python", "R", "Cloud Platforms"], "Required Languages": [], "Department": "Data Science & Analytics", "Job Keywords": ["AI", "Machine Learning", "Data Science", "Predictive Modeling", "Statistical Models", "Big Data", "Python", "R", "TensorFlow", "PyTorch", "Keras", "Hugging Face", "Scikit Learn", "Pandas", "Matplotlib", "PySpark", "SQL", "COBOL", "JAVA", "Cloud Platforms", "Agile", "Gen AI", "Code Refactoring"]}. Got: 1 validation error for JD_Parsed
+JD
+  Field required [type=missing, input_value={'Job Title': ['Associate...I', 'Code Refactoring']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-08-21 11:21:21,582 [INFO] Received request to parse job description.
+2025-08-21 11:21:21,583 [INFO] Processing raw JD text input.
+2025-08-21 11:21:21,583 [INFO] Starting JD parsing workflow.
+2025-08-21 11:21:26,536 [ERROR] Error __ parsing job description: Failed to parse JD_Parsed from completion {"Job Title": ["Associate Data Scientist", "Data Scientist"], "Job ID": null, "Notice Period Required": null, "Work Mode": null, "Links": null, "profile": "As an Associate Data Scientist at IBM, you will work to solve business problems using leading edge and open-source tools such as Python, R, and TensorFlow, combined with IBM tools and our AI application suites. You will prepare, analyze, and understand data to deliver insight, predict emerging trends, and provide recommendations to stakeholders.", "Location": "Pune", "Job Level": null, "Company Name": "IBM", "Experience Required/": {"minimum": 3, "maximum": 7}, "Key Responsibilities": ["Implementing and validating predictive and prescriptive models and creating and maintaining statistical models with a focus on big data & incorporating machine learning techniques in your projects", "Writing programs to cleanse and integrate data in an efficient and reusable manner", "Working in an Agile, collaborative environment, partnering with other scientists, engineers, consultants and database administrators of all backgrounds and disciplines to bring analytical rigor and statistical methods to the challenges of predicting behaviors", "Communicating with internal and external clients to understand and define business needs and appropriate modelling techniques to provide analytical solutions", "Evaluating modelling results and communicating the results to technical and non-technical audiences", "Develop POCs to validate and showcase the feasibility and effectiveness of the proposed AI solutions", "Collaborate with development teams to implement and iterate on POCs, ensuring alignment with customer requirements and expectations", "Help in showcasing the ability of Gen AI code assistant to refactor/rewrite and document code from one language to another, particularly COBOL to JAVA through rapid prototypes/PoC", "Document solution architectures, design decisions, implementation details, and lessons learned", "Create technical documentation, white papers, and best practice guides"], "Required Education": ["Bachelor's Degree", "Master's Degree"], "Required Certifications": [], "Required Core Skills": ["Python", "R", "TensorFlow", "PyTorch", "Keras", "Scikit-learn", "Pandas", "Matplotlib", "SQL", "PySpark", "Hugging Face", "Natural Language Processing", "Machine Learning", "Deep Learning", "Data Science", "Big Data", "Statistics", "COBOL", "Java"], "Required Soft Skills": null, "Required Technical Skills": ["Python", "R", "TensorFlow", "PyTorch", "Keras", "Scikit-learn", "Pandas", "Matplotlib", "SQL", "PySpark", "Hugging Face", "COBOL", "Java", "Cloud Platforms"], "Required Frameworks, Libraries and Softwear": ["TensorFlow", "PyTorch", "Keras", "Hugging Face", "Scikit-learn", "Pandas", "Matplotlib", "PySpark", "COBOL", "Java"], "Required Languages": ["Python", "R", "Java", "COBOL", "SQL"], "Department": "Data Science & Analytics", "Job Keywords": ["Artificial Intelligence", "Predictive modeling", "Prescriptive modeling", "Big Data", "Agile", "POC", "Gen AI", "IBM tools", "AI application suites", "cloud platforms"]}. Got: 1 validation error for JD_Parsed
+JD
+  Field required [type=missing, input_value={'Job Title': ['Associate...es', 'cloud platforms']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-08-21 11:21:49,097 [INFO] Received request to parse job description.
+2025-08-21 11:21:49,098 [INFO] Processing raw JD text input.
+2025-08-21 11:21:49,098 [INFO] Starting JD parsing workflow.
+2025-08-21 11:21:52,186 [ERROR] Error __ parsing job description: 'JD_Parsed' object has no attribute 'output'
+2025-08-21 11:22:58,362 [INFO] Received request to parse job description.
+2025-08-21 11:22:58,362 [INFO] Processing raw JD text input.
+2025-08-21 11:22:58,363 [INFO] Starting JD parsing workflow.
+2025-08-21 11:23:02,603 [ERROR] Error __ parsing job description: 'JD_Parsed' object has no attribute 'output'
+2025-08-21 11:23:28,532 [INFO] Received request to parse job description.
+2025-08-21 11:23:28,533 [INFO] Processing raw JD text input.
+2025-08-21 11:23:28,535 [INFO] Starting JD parsing workflow.
+2025-08-21 11:23:32,449 [ERROR] Error __ parsing job description: 'JD_Parsed' object has no attribute 'output'
+2025-08-21 11:25:45,371 [INFO] Received request to parse job description.
+2025-08-21 11:25:45,372 [INFO] Processing raw JD text input.
+2025-08-21 11:25:45,378 [INFO] Starting JD parsing workflow.
+2025-08-21 11:25:49,871 [INFO] JD parsing completed.
+2025-08-21 11:51:05,885 [INFO] Received request to upload 2 files.
+2025-08-21 11:51:05,887 [INFO] Processing file: _Gaurav_Sharma latest  -horeca.pdf with content type application/pdf
+2025-08-21 11:51:06,013 [INFO] CV parsing workflow started for file: _Gaurav_Sharma latest  -horeca.pdf
+2025-08-21 11:51:10,241 [INFO] CV parsing workflow ended for file: _Gaurav_Sharma latest  -horeca.pdf
+2025-08-21 11:51:10,241 [INFO] Processing file: Praveen’s resume.pdf with content type application/pdf
+2025-08-21 11:51:10,294 [INFO] CV parsing workflow started for file: Praveen’s resume.pdf
+2025-08-21 11:51:28,248 [INFO] CV parsing workflow ended for file: Praveen’s resume.pdf
+2025-08-21 11:51:28,249 [INFO]  ********************   Finished processing all files. ********************  
+2025-08-21 12:09:30,263 [INFO] Received request to upload 2 files.
+2025-08-21 12:09:30,264 [INFO] Processing file: Praveen’s resume.pdf with content type application/pdf
+2025-08-21 12:09:30,352 [INFO] CV parsing workflow started for file: Praveen’s resume.pdf
+2025-08-21 12:09:34,964 [INFO] CV parsing workflow ended for file: Praveen’s resume.pdf
+2025-08-21 12:09:34,965 [INFO] Processing file: _Gaurav_Sharma latest  -horeca.pdf with content type application/pdf
+2025-08-21 12:09:35,044 [INFO] CV parsing workflow started for file: _Gaurav_Sharma latest  -horeca.pdf
+2025-08-21 12:10:00,111 [INFO] CV parsing workflow ended for file: _Gaurav_Sharma latest  -horeca.pdf
+2025-08-21 12:10:00,112 [INFO]  ********************   Finished processing all files. ********************  
+2025-08-21 12:11:45,943 [INFO] Received request to parse job description.
+2025-08-21 12:11:45,944 [INFO] Processing raw JD text input.
+2025-08-21 12:11:45,946 [INFO] Starting JD parsing workflow.
+2025-08-21 12:11:50,779 [ERROR] Error __ parsing job description: Failed to parse JD_Parsed from completion {"Job Title": ["Data Scientist-Artificial Intelligence IBM"], "Job ID": null, "Notice Period Required": null, "Work Mode": null, "Links": null, "profile": "As an Associate Data Scientist at IBM, you will work to solve business problems using leading edge and open-source tools such as Python, R, and TensorFlow, combined with IBM tools and our AI application suites.", "Location": "Pune", "Job Level": "Associate", "Company Name": "IBM", "Experience Required/": {"minimum": 3, "maximum": 7}, "Key Responsibilities": ["Implement and validate predictive and prescriptive models and create and maintain statistical models with a focus on big data & incorporating machine learning techniques", "Write programs to cleanse and integrate data in an efficient and reusable manner", "Work in an Agile, collaborative environment, partnering with other scientists, engineers, consultants and database administrators to bring analytical rigor and statistical methods to predicting behaviors", "Communicate with internal and external clients to understand and define business needs and appropriate modeling techniques to provide analytical solutions", "Evaluate modeling results and communicate the results to technical and non-technical audiences", "Develop Proof of Concept (POC) to validate and showcase the feasibility and effectiveness of proposed AI solutions", "Collaborate with development teams to implement and iterate on POCs, ensuring alignment with customer requirements and expectations", "Help showcase the ability of Gen AI code assistant to refactor/rewrite and document code from one language to another, particularly COBOL to JAVA through rapid prototypes/PoC", "Document solution architectures, design decisions, implementation details, and lessons learned", "Create technical documentation, white papers, and best practice guides"], "Required Education": ["Bachelor's Degree", "Master's Degree"], "Required Certifications": [], "Required Core Skills": ["Python", "R", "TensorFlow", "Machine Learning", "Statistical Modeling", "Big Data", "Data Cleansing", "Data Integration", "Agile", "Communication", "Stakeholder Management"], "Required Soft Skills": ["Communication", "Collaboration", "Teamwork"], "Required Technical Skills": ["Python", "R", "TensorFlow", "PyTorch", "Keras", "Hugging Face", "SciKit Learn", "Pandas", "Matplotlib", "PySpark", "SQL", "COBOL", "JAVA", "Cloud Platforms"], "Required Frameworks, Libraries and Softwear": ["Python", "R", "TensorFlow", "PyTorch", "Keras", "Hugging Face", "SciKit Learn", "Pandas", "Matplotlib", "PySpark", "SQL", "COBOL", "JAVA", "Cloud Platforms"], "Required Languages": ["Python", "R", "Java", "COBOL", "SQL"], "Department": "Data Science & Analytics", "Job Keywords": ["Artificial Intelligence", "Gen AI", "POC", "White Papers", "Best Practice Guides", "AI application suites"]}. Got: 1 validation error for JD_Parsed
+JD
+  Field required [type=missing, input_value={'Job Title': ['Data Scie...AI application suites']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE 
+2025-08-23 18:40:38,499 [INFO] Received request to parse job description.
+2025-08-23 18:40:38,508 [INFO] Processing raw JD text input.
+2025-08-23 18:40:38,509 [INFO] Starting JD parsing workflow.
+2025-08-23 18:40:46,685 [INFO] JD parsing completed.
+2025-08-23 18:42:32,350 [INFO] Received request to parse job description.
+2025-08-23 18:42:32,351 [INFO] Processing raw JD text input.
+2025-08-23 18:42:32,352 [INFO] Starting JD parsing workflow.
+2025-08-23 18:42:36,286 [INFO] JD parsing completed.
+2025-08-23 18:43:02,492 [INFO] Received request to parse job description.
+2025-08-23 18:43:02,492 [INFO] Processing raw JD text input.
+2025-08-23 18:43:02,493 [INFO] Starting JD parsing workflow.
+2025-08-23 18:43:06,689 [INFO] JD parsing completed.
+2025-08-23 18:43:35,987 [INFO] Received request to parse job description.
+2025-08-23 18:43:35,987 [INFO] Processing raw JD text input.
+2025-08-23 18:43:35,988 [INFO] Starting JD parsing workflow.
+2025-08-23 18:43:39,899 [INFO] JD parsing completed.
+2025-08-23 18:47:08,658 [INFO] Received request to parse job description.
+2025-08-23 18:47:08,659 [INFO] Processing raw JD text input.
+2025-08-23 18:47:08,659 [INFO] Starting JD parsing workflow.
+2025-08-23 18:47:13,015 [INFO] JD parsing completed.
+2025-08-23 18:47:13,022 [INFO] Received request to parse job description.
+2025-08-23 18:47:13,023 [INFO] Processing raw JD text input.
+2025-08-23 18:47:13,024 [INFO] Starting JD parsing workflow.
+2025-08-23 18:47:18,809 [INFO] JD parsing completed.
+2025-08-24 20:40:54,988 [INFO] Received request to parse job description.
+2025-08-24 20:40:54,990 [INFO] Processing raw JD text input.
+2025-08-24 20:40:54,991 [INFO] Starting JD parsing workflow.
+2025-08-24 20:40:59,523 [INFO] JD parsing completed.
+2025-08-24 20:43:14,254 [INFO] Received request to parse job description.
+2025-08-24 20:43:14,271 [INFO] Processing raw JD text input.
+2025-08-24 20:43:14,277 [INFO] Starting JD parsing workflow.
+2025-08-24 20:43:18,770 [INFO] JD parsing completed.
+2025-08-24 20:48:46,925 [INFO] Received request to parse job description.
+2025-08-24 20:48:46,926 [INFO] Processing raw JD text input.
+2025-08-24 20:48:46,927 [INFO] Starting JD parsing workflow.
+2025-08-24 20:48:46,940 [ERROR] Error __ parsing job description: type object 'Evaluation_State' has no attribute 'model_json_schema'
+2025-08-24 20:49:21,562 [INFO] Received request to parse job description.
+2025-08-24 20:49:21,563 [INFO] Processing raw JD text input.
+2025-08-24 20:49:21,564 [INFO] Starting JD parsing workflow.
+2025-08-24 20:49:21,575 [ERROR] Error __ parsing job description: type object 'Evaluation_State' has no attribute 'model_json_schema'
+2025-08-24 20:49:23,113 [INFO] Received request to parse job description.
+2025-08-24 20:49:23,114 [INFO] Processing raw JD text input.
+2025-08-24 20:49:23,114 [INFO] Starting JD parsing workflow.
+2025-08-24 20:49:23,118 [ERROR] Error __ parsing job description: type object 'Evaluation_State' has no attribute 'model_json_schema'
+2025-08-24 20:49:43,897 [INFO] Received request to parse job description.
+2025-08-24 20:49:43,898 [INFO] Processing raw JD text input.
+2025-08-24 20:49:43,900 [INFO] Starting JD parsing workflow.
+2025-08-24 20:49:43,903 [ERROR] Error __ parsing job description: type object 'Evaluation_State' has no attribute 'model_json_schema'
+2025-08-24 20:49:59,424 [INFO] Received request to parse job description.
+2025-08-24 20:49:59,424 [INFO] Processing raw JD text input.
+2025-08-24 20:49:59,425 [INFO] Starting JD parsing workflow.
+2025-08-24 20:49:59,429 [ERROR] Error __ parsing job description: type object 'Evaluation_State' has no attribute 'model_json_schema'
+2025-08-24 20:51:01,419 [INFO] Received request to parse job description.
+2025-08-24 20:51:01,420 [INFO] Processing raw JD text input.
+2025-08-24 20:51:01,421 [INFO] Starting JD parsing workflow.
+2025-08-24 20:51:01,423 [ERROR] Error __ parsing job description: type object 'Evaluation_State' has no attribute 'model_json_schema'
+2025-08-24 20:51:16,793 [INFO] Received request to parse job description.
+2025-08-24 20:51:16,807 [INFO] Processing raw JD text input.
+2025-08-24 20:51:16,809 [INFO] Starting JD parsing workflow.
+2025-08-24 20:51:22,059 [INFO] JD parsing completed.
+2025-08-24 22:12:23,882 [INFO] Received request to upload 2 files.
+2025-08-24 22:13:02,944 [INFO] Received request to parse job description.
+2025-08-24 22:13:02,945 [INFO] Processing raw JD text input.
+2025-08-24 22:13:02,946 [INFO] Starting JD parsing workflow.
+2025-08-24 22:13:06,896 [INFO] JD parsing completed.
+2025-08-24 22:13:23,454 [INFO] Received request to upload 2 files.
+2025-08-24 22:14:02,410 [INFO] Received request to upload 2 files.
+2025-08-24 22:15:06,276 [INFO] Received request to upload 2 files.
+2025-08-24 22:15:33,216 [INFO] Received request to upload 2 files.
+2025-08-24 22:16:57,498 [INFO] Received request to upload 2 files.
+2025-08-24 22:17:02,780 [INFO] Received request to upload 2 files.
+2025-08-24 22:17:28,401 [INFO] Received request to upload 2 files.
+2025-08-24 22:18:27,988 [INFO] Received request to upload 2 files.
+2025-08-24 22:24:39,584 [INFO] Received request to upload 2 files.
+2025-08-24 22:24:39,585 [INFO] Reading file 1: Praveen’s resume.pdf
+2025-08-24 22:24:39,587 [INFO] Reading file 2: Deependra Manav.pdf
+2025-08-24 22:24:39,588 [INFO] Extracting text from file 1
+2025-08-24 22:24:39,677 [INFO] Extracting text from file 2
+2025-08-24 22:24:39,711 [INFO] Invoking CV parsing workflow.
+2025-08-24 22:24:47,056 [INFO] CV parsing workflow completed successfully.
+2025-08-24 22:41:52,417 [INFO] Received request to upload 1 files.
+2025-08-24 22:41:52,418 [INFO] Reading file 1: _Gaurav_Sharma latest  -horeca.pdf
+2025-08-24 22:41:52,419 [INFO] Extracting text from file 1
+2025-08-24 22:41:52,501 [INFO] Invoking CV parsing workflow.
+2025-08-24 22:41:55,800 [INFO] CV parsing workflow completed successfully.
+2025-08-24 22:42:12,467 [INFO] Received request to parse job description.
+2025-08-24 22:42:12,468 [INFO] Processing raw JD text input.
+2025-08-24 22:42:12,469 [INFO] Starting JD parsing workflow.
+2025-08-24 22:42:15,266 [INFO] JD parsing completed.
+2025-08-24 22:49:34,316 [INFO] Received request to upload 2 files.
+2025-08-24 22:49:34,318 [INFO] Reading file 1: Prasanna’s resume.pdf
+2025-08-24 22:49:34,321 [INFO] Reading file 2: Praveen’s resume.pdf
+2025-08-24 22:49:34,322 [INFO] Extracting text from file 1
+2025-08-24 22:49:34,377 [INFO] Extracting text from file 2
+2025-08-24 23:05:33,607 [INFO] Received request to upload 3 files.
+2025-08-24 23:05:33,611 [INFO] Reading file 1: Shaukat_Shaikh.pdf
+2025-08-24 23:05:33,613 [INFO] Reading file 2: Akhil_Das.pdf
+2025-08-24 23:05:33,616 [INFO] Reading file 3: pankaj backend engineer.pdf
+2025-08-24 23:05:33,620 [INFO] Extracting text from file 1
+2025-08-24 23:05:33,672 [INFO] Extracting text from file 2
+2025-08-24 23:05:33,717 [INFO] Extracting text from file 3
+2025-08-25 18:04:26,051 [INFO] Received request to upload 1 files.
+2025-08-25 18:04:26,052 [INFO] Reading file 1: Akhil_Das.pdf
+2025-08-25 18:04:26,053 [INFO] Extracting text from file 1
+2025-08-25 18:06:50,702 [INFO] Received request to upload 2 files.
+2025-08-25 18:06:50,704 [INFO] Reading file 1: Shaukat_Shaikh.pdf
+2025-08-25 18:06:50,706 [INFO] Reading file 2: Senior Accounting .pdf
+2025-08-25 18:06:50,706 [INFO] Extracting text from file 1
+2025-08-25 18:06:50,845 [INFO] Extracting text from file 2
+2025-08-25 18:19:13,334 [INFO] Received request to upload 2 files.
+2025-08-25 18:19:13,336 [INFO] Reading file 1: Senior Accounting .pdf
+2025-08-25 18:19:13,337 [INFO] Reading file 2: Shaukat_Shaikh.pdf
+2025-08-25 18:19:13,337 [INFO] Extracting text from file 1
+2025-08-25 18:19:13,410 [INFO] Extracting text from file 2
